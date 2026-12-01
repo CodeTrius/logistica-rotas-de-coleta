@@ -1,0 +1,248 @@
+{
+  "pontos": [
+    {
+      "nome": "Bresser",
+      "endereco": "Praça Giuseppe Cesari, 54 (Baixos do Viaduto Bresser)",
+      "coordenadas": [
+        -46.60646234,
+        -23.5434034
+      ],
+      "kg": 0
+    },
+    {
+      "nome": "Mooca",
+      "endereco": "Avenida Pires do Rio, 600 (Baixo Viaduto Bresser)",
+      "coordenadas": [
+        -46.60277055,
+        -23.54752324
+      ],
+      "kg": 42
+    },
+    {
+      "nome": "Belém",
+      "endereco": "Rua Belarmino Matos, 26 (baixos do Viaduto Guadalajara)",
+      "coordenadas": [
+        -46.59391808,
+        -23.54324163
+      ],
+      "kg": 59
+    },
+    {
+      "nome": "Brás",
+      "endereco": "Avenida Presidente Wilson, 1 (Baixo Viaduto Professor Alberto Mesquita de Carvalho)",
+      "coordenadas": [
+        -46.610758,
+        -23.55450238
+      ],
+      "kg": 76
+    },
+    {
+      "nome": "Mendes Caldeira",
+      "endereco": "Rua Monsenhor Andrade, 685",
+      "coordenadas": [
+        -46.62234212,
+        -23.53928254
+      ],
+      "kg": 38
+    },
+    {
+      "nome": "Pari",
+      "endereco": "Avenida Carlos de Campos, 996, esquina com Avenida Presidente Castelo Branco",
+      "coordenadas": [
+        -46.60936444,
+        -23.52444165
+      ],
+      "kg": 55
+    },
+    {
+      "nome": "Glicério",
+      "endereco": "Praça Ministro Francisco Sá Carneiro, 6 (Baixos do Viaduto Glicério, acesso pela Avenida do Estado, 4434)",
+      "coordenadas": [
+        -46.62646319,
+        -23.55412196
+      ],
+      "kg": 72
+    },
+    {
+      "nome": "Cambuci ",
+      "endereco": "Avenida Dom Pedro I, 38",
+      "coordenadas": [
+        -46.61136516,
+        -23.56485942
+      ],
+      "kg": 34
+    },
+    {
+      "nome": "Água Rasa",
+      "endereco": "Avenida Salim Farah Maluf, 1500",
+      "coordenadas": [
+        -46.58057767,
+        -23.54374755
+      ],
+      "kg": 51
+    },
+    {
+      "nome": "Tatuapé",
+      "endereco": "Avenida Salim Farah Maluf, 179, Praça Tito Lívio Ferreira (Central de Triagem)",
+      "coordenadas": [
+        -46.5833247,
+        -23.52948778
+      ],
+      "kg": 68
+    },
+    {
+      "nome": "Tereza Cristina ",
+      "endereco": "Avenida Teresa Cristina, 10 x Avenida do Estado",
+      "coordenadas": [
+        -46.60852849,
+        -23.56913863
+      ],
+      "kg": 30
+    }
+  ],
+  "metros": [
+    [
+      0,
+      2619,
+      2802.2,
+      3583.8,
+      3569.3,
+      3470,
+      4457.5,
+      6492.2,
+      4943.2,
+      4543.9,
+      6086.7
+    ],
+    [
+      1272.8,
+      0,
+      2810.9,
+      2702.4,
+      4587.8,
+      3749.1,
+      3800.4,
+      5339.7,
+      3753.1,
+      4552.6,
+      4934.3
+    ],
+    [
+      2417.1,
+      1602.9,
+      0,
+      3761.1,
+      5675.2,
+      4893.4,
+      5677.8,
+      6820.4,
+      2141.6,
+      3762.8,
+      6415
+    ],
+    [
+      3033.4,
+      2152.5,
+      4149.9,
+      0,
+      3440.5,
+      5509.7,
+      1916.8,
+      3838.7,
+      4292.2,
+      5913.4,
+      3433.3
+    ],
+    [
+      2768.8,
+      3565.1,
+      4030.4,
+      2330.7,
+      0,
+      4005.3,
+      2934.2,
+      4968,
+      5704.9,
+      5503.5,
+      4562.6
+    ],
+    [
+      2839.2,
+      4512.1,
+      3577.4,
+      5476.9,
+      4049.9,
+      0,
+      5290.3,
+      8385.3,
+      4524.7,
+      4534.2,
+      7979.9
+    ],
+    [
+      4210.6,
+      3967.7,
+      5965.2,
+      2742.3,
+      2979,
+      5632,
+      0,
+      3475.8,
+      6107.4,
+      7728.7,
+      3148.5
+    ],
+    [
+      4478.2,
+      3597.2,
+      5594.7,
+      1528.3,
+      4065.2,
+      6718.2,
+      2656.3,
+      0,
+      5736.9,
+      7358.2,
+      833.7
+    ],
+    [
+      4148,
+      3431.4,
+      3206.6,
+      4958.4,
+      8398.9,
+      7873.9,
+      6875.2,
+      6899,
+      0,
+      3390.9,
+      6493.6
+    ],
+    [
+      4497.4,
+      4658.9,
+      3450.9,
+      7109.8,
+      9670.4,
+      6021,
+      7774.9,
+      9388.7,
+      2516.3,
+      0,
+      8983.2
+    ],
+    [
+      5523.2,
+      4642.2,
+      6639.6,
+      2573.2,
+      5110.2,
+      7763.1,
+      3395.4,
+      1074.1,
+      6781.9,
+      8403.1,
+      0
+    ]
+  ]
+}
